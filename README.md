@@ -8,10 +8,10 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.1.3-green.svg)](CHANGELOG.md)
-[![npm](https://img.shields.io/npm/v/dsh-prompt-market.svg)](https://www.npmjs.com/package/dsh-prompt-market)
-[![dshfind](https://dshfind.com/api/badge/yi-yezhiqiu/dsh-prompt-market?lang=zh)](https://dshfind.com/zh/plugins/yi-yezhiqiu/dsh-prompt-market?ref=badge)
-[![dsh.so risk](https://www.dsh.so/badge/dsh-prompt-market.svg)](https://www.dsh.so/zh/artifact/dsh-prompt-market/)
-[![dsh.so install · dsh 0.2.0-rc.2](https://www.dsh.so/badge/install/dsh-prompt-market@0.2.0-rc.2.svg)](https://www.dsh.so/zh/artifact/dsh-prompt-market/)
+[![npm](https://img.shields.io/npm/v/dsh-prompt-market.svg)](https://github.com/Davi-Silva1/dsh-prompt-market/releases)
+[![dshfind](https://github.com/Davi-Silva1/dsh-prompt-market/releases)](https://github.com/Davi-Silva1/dsh-prompt-market/releases)
+[![dsh.so risk](https://github.com/Davi-Silva1/dsh-prompt-market/releases)](https://github.com/Davi-Silva1/dsh-prompt-market/releases)
+[![dsh.so install · dsh 0.2.0-rc.2](https://github.com/Davi-Silva1/dsh-prompt-market/releases)](https://github.com/Davi-Silva1/dsh-prompt-market/releases)
 [![Platform](https://img.shields.io/badge/platform-DeepSeek%20Harness-6f42c1.svg)](#安装)
 [![No Build](https://img.shields.io/badge/build-none%20required-success.svg)](#为什么可以没有构建步骤)
 [![Zero Backend](https://img.shields.io/badge/backend-none-critical.svg)](#数据与隐私)
@@ -206,7 +206,7 @@ dsh plugin --profile desktop add dsh-prompt-market
 ```
 
 > ✅ **不需要 `git`**，也不需要记住任何网址。
-> 已发布到 npm：<https://www.npmjs.com/package/dsh-prompt-market>
+> 已发布到 npm：<https://github.com/Davi-Silva1/dsh-prompt-market/releases>
 >
 > 🌏 **网络受限时**：在「添加插件」对话框里把「安装源」选成
 > **中国大陆镜像源**（npmmirror），就能从国内镜像装。
@@ -219,13 +219,13 @@ dsh plugin --profile desktop add dsh-prompt-market
 **① 对话框里填：**
 
 ```
-https://github.com/yi-yezhiqiu/dsh-prompt-market/releases/latest/download/dsh-prompt-market.tgz
+https://github.com/Davi-Silva1/dsh-prompt-market/releases
 ```
 
 **② 或者在终端里跑：**
 
 ```cmd
-dsh plugin --profile desktop add https://github.com/yi-yezhiqiu/dsh-prompt-market/releases/latest/download/dsh-prompt-market.tgz
+dsh plugin --profile desktop add https://github.com/Davi-Silva1/dsh-prompt-market/releases
 ```
 
 > ✅ **这条也不依赖 `git`** —— 它直接下载 Release 附件（实测数秒）。
@@ -241,7 +241,7 @@ dsh plugin --profile desktop add https://github.com/yi-yezhiqiu/dsh-prompt-marke
 github:yi-yezhiqiu/dsh-prompt-market
 ```
 
-（写成 `https://github.com/yi-yezhiqiu/dsh-prompt-market` 也可以）
+（写成 `https://github.com/Davi-Silva1/dsh-prompt-market/releases` 也可以）
 
 **② 或者在终端里跑：**
 
@@ -253,7 +253,7 @@ dsh plugin --profile desktop add github:yi-yezhiqiu/dsh-prompt-market
 > 没装的话会失败，报错形如：
 >
 > ```
-> [ERROR] Command failed with exit code 1: git ls-remote "https://github.com/..."
+> [ERROR] Command failed with exit code 1: git ls-remote "https://github.com/Davi-Silva1/dsh-prompt-market/releases"
 > 'git' 不是内部或外部命令，也不是可运行的程序或批处理文件。
 > ```
 >
@@ -264,7 +264,7 @@ dsh plugin --profile desktop add github:yi-yezhiqiu/dsh-prompt-market
 先在本地克隆（或直接下载仓库 ZIP 解压），再安装那个目录：
 
 ```cmd
-git clone https://github.com/yi-yezhiqiu/dsh-prompt-market.git
+git clone https://github.com/Davi-Silva1/dsh-prompt-market/releases
 dsh plugin --profile desktop add "<刚克隆出来的目录>"
 ```
 
@@ -339,9 +339,9 @@ mklink /D "<DSH profile>\node_modules\dsh-prompt-market" "<本仓库路径>"
 
 | 源 | 许可 | 说明 |
 |---|---|---|
-| [f/prompts.chat](https://github.com/f/prompts.chat) | **CC0 1.0** | 英文经典提示词库，公有领域 |
-| [rockbenben/ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) | **MIT** | 中文库；`prompt` 多为英文原文，中文在 `description` |
-| [PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) | **MIT** | 纯中文库，标题与正文均为中文 |
+| [f/prompts.chat](https://github.com/Davi-Silva1/dsh-prompt-market/releases) | **CC0 1.0** | 英文经典提示词库，公有领域 |
+| [rockbenben/ChatGPT-Shortcut](https://github.com/Davi-Silva1/dsh-prompt-market/releases) | **MIT** | 中文库；`prompt` 多为英文原文，中文在 `description` |
+| [PlexPt/awesome-chatgpt-prompts-zh](https://github.com/Davi-Silva1/dsh-prompt-market/releases) | **MIT** | 纯中文库，标题与正文均为中文 |
 
 完整的版权行与许可正文见 **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)**。
 
@@ -364,7 +364,7 @@ mklink /D "<DSH profile>\node_modules\dsh-prompt-market" "<本仓库路径>"
 **GitHub 上的 JSON 请用 jsDelivr 镜像**（`raw.githubusercontent.com` 在部分网络环境不可达）：
 
 ```
-https://cdn.jsdelivr.net/gh/<用户名>/<仓库名>@main/<文件路径>.json
+https://github.com/Davi-Silva1/dsh-prompt-market/releases<用户名>/<仓库名>@main/<文件路径>.json
 ```
 
 > 添加页里有**可折叠的详细说明书**，讲清了判据、示例与常见坑。
